@@ -11,73 +11,113 @@
     <link rel="stylesheet" href="style.css" />
   </head>
 
-  <style>
-    /* SOLUÇÕES — FUNDO CLARO */
+<style>
+/* MELHORIAS VISUAIS — SOLUÇÕES */
+
+.solutions-section {
+    padding: 70px 28px;
+}
+
+.solutions-section .solutions-title {
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+}
+
+.solutions-section .solutions-description {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 1100px;
+}
+
+/* GRID */
+.solutions-section .solutions-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* CARDS */
+.solutions-section .solution-card {
+    padding: 20px;
+    border: 1px solid #cbd7d0;
+    border-radius: 3px;
+    min-height: 175px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HOVER */
+.solutions-section .solution-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(23, 48, 37, 0.08);
+}
+
+/* TÍTULOS DOS CARDS */
+.solutions-section .solution-card h3 {
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 1.25;
+    margin: 8px 0;
+}
+
+/* DESCRIÇÕES */
+.solutions-section .solution-card > p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* LINKS */
+.solutions-section .solution-card > a {
+    margin-top: auto;
+    padding-top: 14px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* ÍCONES */
+.solutions-section .card-icon {
+    transition: all 0.3s ease;
+}
+
+.solutions-section .solution-card:hover .card-icon {
+    transform: scale(1.08);
+}
+
+/* TABLET */
+@media (max-width: 1100px) {
+    .solutions-section .solutions-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
     .solutions-section {
-      background:
-        radial-gradient(
-          ellipse at 82% 10%,
-          rgba(98, 227, 167, 0.11),
-          transparent 28%
-        ),
-        var(--light);
-      color: #173025;
-    }
-
-    .solutions-section .solutions-title {
-      color: #173025;
-    }
-
-    .solutions-section .solutions-description {
-      color: #66766e;
-    }
-
-    .solutions-section .section-label {
-      color: #2d8b64;
+        padding: 45px 18px;
     }
 
     .solutions-section .solutions-grid {
-      border-color: #cbd7d0;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .solutions-section .solutions-title {
+        font-size: 32px;
+    }
+
+    .solutions-section .solutions-description {
+        font-size: 16px;
     }
 
     .solutions-section .solution-card {
-      border-color: #cbd7d0;
-      background: rgba(255, 255, 255, 0.72);
+        min-height: 165px;
     }
-
-    .solutions-section .solution-card:hover {
-      border-color: rgba(45, 139, 100, 0.55);
-      background: #ffffff;
-    }
-
-    .solutions-section .card-icon {
-      border-color: rgba(45, 139, 100, 0.24);
-      background: rgba(98, 227, 167, 0.1);
-      color: #287c5a;
-    }
-
-    .solutions-section .card-category {
-      color: #7b8a82;
-    }
-
-    .solutions-section .solution-card h3 {
-      color: #173025;
-    }
-
-    .solutions-section .solution-card > p {
-      color: #66766e;
-    }
-
-    .solutions-section .solution-card > a {
-      color: #36584a;
-    }
-
-    .solutions-section .solution-card > a span,
-    .solutions-section .solution-card > a:hover,
-    .solutions-section .solution-card > a:focus-visible {
-      color: #287c5a;
-    }
-  </style>
+}
+</style>
   <body>
     <header class="header">
       <div class="nav-container">
