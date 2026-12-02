@@ -6,7 +6,295 @@
     <title>Nexo | Como funciona</title>
     <link rel="stylesheet" href="style.css" />
   </head>
+  <style>
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
 
+body {
+    background-color: #ffffff;
+    color: #111111;
+}
+
+/* Cabeçalho */
+.header {
+    background-color: #0b0f0d;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand-icon {
+    width: 28px;
+    height: 28px;
+    fill: none;
+    stroke: #10b981;
+    stroke-width: 2.2;
+}
+
+.brand-name {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: -0.5px;
+}
+
+.brand-divider {
+    width: 1px;
+    height: 24px;
+    background-color: #333333;
+}
+
+.brand-subtitle {
+    color: #888888;
+    font-size: 10px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+/* Navegação */
+.navigation {
+    display: flex;
+    gap: 32px;
+}
+
+.navigation a {
+    color: #888888;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #10b981;
+}
+
+/* Botões do Cabeçalho */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.button-primary {
+    background-color: #10b981;
+    color: #0b0f0d;
+}
+
+.button-primary:hover {
+    background-color: #059669;
+}
+
+.button-outline {
+    border: 1px solid #2b3330;
+    color: #ffffff;
+    background-color: transparent;
+}
+
+.button-outline:hover {
+    border-color: #10b981;
+    color: #10b981;
+}
+
+/* Botão Menu Mobile (escondido no desktop) */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 24px;
+    height: 2px;
+    background-color: #ffffff;
+    display: block;
+}
+
+/* Seção Principal: Como Funciona */
+.como-funciona {
+    padding: 80px 20px 100px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+}
+
+.section-header {
+    margin-bottom: 40px;
+}
+
+.badge {
+    color: #10b981;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.badge::before {
+    content: "• ";
+}
+
+.section-header h1 {
+    font-size: 42px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #111111;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Divisórias */
+.divider {
+    width: 100%;
+    height: 1px;
+    background-color: #e5e7eb;
+    margin: 50px 0;
+}
+
+/* Passos (Steps) */
+.step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+.step-number {
+    font-size: 48px;
+    font-weight: 400;
+    color: #10b981;
+    min-width: 80px;
+}
+
+.step-content h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #111111;
+    margin-bottom: 12px;
+}
+
+.step-content p {
+    font-size: 15px;
+    color: #555555;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    max-width: 580px;
+}
+
+.step-footer {
+    font-size: 13px;
+    color: #10b981;
+    font-weight: 500;
+}
+
+/* Seção Escura: Responsabilidade */
+.responsabilidade-section {
+    background-color: #0b0f0d;
+    color: #ffffff;
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.badge-dark {
+    color: #10b981;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.responsabilidade-section h2 {
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #ffffff;
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+}
+
+.responsabilidade-section p {
+    color: #a3a3a3;
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 680px;
+}
+
+/* Responsividade básica */
+@media (max-width: 768px) {
+    .header {
+        padding: 16px 20px;
+    }
+
+    .navigation,
+    .header-actions {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .section-header h1 {
+        font-size: 32px;
+    }
+
+    .step-item {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+    </style>
   <body>
     <!-- CABEÇALHO -->
     <header class="header">
