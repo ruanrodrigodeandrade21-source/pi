@@ -1,4 +1,4 @@
-/* Tela de autenticação — mantém a identidade visual da Nexo */
+/* Tela de autenticação — mantém a identidade visual da CRIAtech */
 .auth-page { min-height: 100vh; background: radial-gradient(ellipse at 50% 35%, rgba(45,112,79,.17), transparent 48%), var(--bg); }
 .auth-header { background: rgba(7,16,13,.82); }
 .back-link { color: var(--muted); font-size: 12px; transition: color .2s; }
