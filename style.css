@@ -934,3 +934,88 @@ h2 span {
     transform: scale(0.75);
   }
 }
+
+
+/* CORREÇÃO DE LARGURA E VAZAMENTO HORIZONTAL */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  position: relative;
+}
+
+img,
+svg,
+video,
+iframe {
+  max-width: 100%;
+}
+
+@media (max-width: 650px) {
+  .nav-container {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .brand {
+    min-width: 0;
+    gap: 7px;
+  }
+
+  .brand-name {
+    font-size: clamp(21px, 6vw, 28px);
+    letter-spacing: -1.2px;
+    white-space: nowrap;
+  }
+
+  .brand-divider {
+    margin-left: 3px;
+  }
+
+  .brand-subtitle {
+    font-size: 6px;
+    flex-shrink: 0;
+  }
+
+  .header-actions {
+    min-width: 0;
+    gap: 5px;
+  }
+
+  .header-actions .button {
+    white-space: nowrap;
+  }
+
+  .menu-toggle {
+    flex-shrink: 0;
+  }
+
+  .hero-visual {
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-inner,
+  .integration-inner {
+    max-width: 100%;
+  }
+
+  .hero-buttons .button {
+    max-width: 100%;
+  }
+
+  .hero-bottom {
+    min-width: 0;
+    flex-wrap: wrap;
+    padding: 18px 0;
+  }
+
+  .integration-inner {
+    overflow: hidden;
+  }
+}
