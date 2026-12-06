@@ -11,6 +11,20 @@ O site apresenta a proposta da CRIAtech, suas soluções, o processo de implanta
 
 A ideia central é ajudar empresas a economizar tempo e organizar melhor suas operações por meio de automações e integrações.
 
+## 📚 Documentação / Wiki
+
+A documentação completa do projeto está organizada na pasta **[wiki](wiki/Home.md)**. Ela contém informações sobre:
+
+- Apresentação e objetivos do projeto;
+- Funcionalidades e páginas do site;
+- Tecnologias utilizadas;
+- Estrutura dos arquivos;
+- Instalação e execução local;
+- Autenticação com Supabase;
+- Segurança e boas práticas;
+- Publicação na Vercel;
+- Perguntas frequentes.
+
 ## 🚀 Funcionalidades e páginas
 
 - **Página inicial:** apresentação da CRIAtech e de sua proposta de valor.
@@ -36,20 +50,31 @@ O projeto também apresenta ferramentas e serviços que podem fazer parte das so
 
 ```text
 pi/
-├── index.html              # Página inicial
-├── solucaos.html           # Página de soluções
-├── como-funciona.html      # Etapas do processo
-├── planos.html             # Planos e investimento
-├── style.css               # Estilos gerais
-├── planos.css              # Estilos da página de planos
-├── script.js               # Interações e menu mobile
-├── login.html              # Tela de login e cadastro
-├── login.css               # Estilos da área de autenticação
-├── login2.js               # Lógica de autenticação
-└── supabase-config.js      # Configuração pública do Supabase
+├── CONFIGURAR-AUTENTICACAO.md
+├── README.md
+├── wiki/
+│   ├── Home.md
+│   ├── Sobre-o-projeto.md
+│   ├── Funcionalidades.md
+│   ├── Tecnologias.md
+│   ├── Estrutura-do-projeto.md
+│   ├── Instalacao.md
+│   ├── Autenticacao.md
+│   ├── Seguranca.md
+│   ├── Publicacao.md
+│   └── FAQ.md
+├── index.html
+├── solucaos.html
+├── como-funciona.html
+├── planos.html
+├── style.css
+├── planos.css
+├── script.js
+├── login.html
+├── login.css
+├── login2.js
+└── supabase-config.js
 ```
-
-> O repositório pode conter outros arquivos auxiliares. A lista acima destaca os principais arquivos utilizados pelas páginas descritas.
 
 ## 💻 Como executar localmente
 
@@ -80,7 +105,7 @@ Para utilizar a autenticação em outro ambiente:
 1. Crie ou utilize um projeto no [Supabase](https://supabase.com/).
 2. Confira a URL do projeto e a chave pública (*publishable key* ou chave anon, conforme a configuração do projeto).
 3. Atualize os valores de `url` e `anonKey` em `supabase-config.js`.
-4. No painel do Supabase, configure as URLs permitidas do site e o endereço de redirecionamento de confirmação de e-mail para a página `/login.html).
+4. No painel do Supabase, configure as URLs permitidas do site e o endereço de redirecionamento de confirmação de e-mail para a página `/login.html`.
 5. Habilite e configure o provedor de e-mail em **Authentication**.
 
 **Segurança:** nunca coloque a chave `service_role`, senhas ou outros segredos no código do navegador ou no repositório. Utilize somente a chave pública apropriada para aplicações frontend e configure as políticas de acesso do banco de dados (RLS) quando houver dados armazenados.
